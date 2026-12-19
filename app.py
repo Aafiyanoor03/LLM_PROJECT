@@ -37,7 +37,7 @@ model = st.selectbox(
 key = st.secrets["GROQ_API_KEY"]
 
 prompt = (
-    "Give 5 frequently asked interview Questions and Answers "
+    "Give number frequently asked interview Questions and Answers "
     "for the job role " + role +
     " with difficulty level " + difficulty
 )
