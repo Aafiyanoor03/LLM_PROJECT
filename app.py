@@ -9,3 +9,4 @@ st.set_page_config(
 st.title("AI Interview Assistant")
 st.caption("Launched by Aafiya Noor")
 st.caption("this requiement for question and answer")
+role = st.selectbox("job role",["python developer","ML Developer","Data Analyst","Engineer" , "devOps Engineer", "network Engineer"])
