@@ -24,7 +24,8 @@ difficulty = st.selectbox(
 
 model = st.selectbox(
     "Model",
-    ["qwen/qwen3-32b", "openai/gpt-oss-safeguard-20b",
+    ["openai/gpt-oss-120b", 
+     "openai/gpt-oss-safeguard-20b",
      "openai/gpt-oss-20b"]
 )
 
@@ -59,6 +60,5 @@ if st.button("Generate"):
 st.caption("powered by GitHub and Streamlit")
 
 
-        
         
 
