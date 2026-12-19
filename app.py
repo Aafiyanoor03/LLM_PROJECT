@@ -20,18 +20,19 @@ difficulty = st.selectbox(
     "Difficulty",
     ["Beginner", "Intermediate", "Advanced"]
 )
-number = st.slider(
-    "Select Number of Questions",
-    1,       # Minimum
-    10,      # Maximum
-    5        # Default value
-)
+
 model = st.selectbox(
     "Model",
     ["openai/gpt-oss-120b", 
      "openai/gpt-oss-safeguard-20b",
      "qwen/qwen3.8-27b",
      "openai/gpt-oss-20b"]
+)
+number = st.slider(
+    "Select Number of Questions",
+    1,       # Minimum
+    10,      # Maximum
+    5        # Default value
 )
 
 key = st.secrets["GROQ_API_KEY"]
