@@ -26,6 +26,7 @@ model = st.selectbox(
     "Model",
     ["openai/gpt-oss-120b", 
      "openai/gpt-oss-safeguard-20b",
+     "qwen/qwen3.8-27b",
      "openai/gpt-oss-20b"]
 )
 
